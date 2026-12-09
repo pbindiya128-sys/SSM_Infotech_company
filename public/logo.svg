@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="ssmGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0756A5" />
+      <stop offset="55%" stop-color="#087FD1" />
+      <stop offset="100%" stop-color="#16B9E9" />
+    </linearGradient>
+    <linearGradient id="ssmAccent" x1="18" y1="16" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#16B9E9" />
+      <stop offset="100%" stop-color="#FFFFFF" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="#101827" stroke="url(#ssmGrad)" stroke-width="2.5" />
+  <path
+    d="M20 22C20 18.6863 22.6863 16 26 16H41L36 22H26.5C25.6716 22 25 22.6716 25 23.5C25 24.3284 25.6716 25 26.5 25H37.5C41.6421 25 45 28.3579 45 32.5C45 36.6421 41.6421 40 37.5 40H21L26 34H37C38.1046 34 39 33.1046 39 32C39 30.8954 38.1046 30 37 30H26C22.6863 30 20 27.3137 20 24V22Z"
+    fill="url(#ssmAccent)"
+  />
+  <path d="M18 45H46" stroke="#16B9E9" stroke-width="2.5" stroke-linecap="round" opacity="0.85" />
+  <circle cx="46" cy="18" r="3" fill="#16B9E9" />
+</svg>
